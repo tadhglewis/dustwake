@@ -20,6 +20,8 @@
 
 ## Start riding
 
+`dist/` isn't kept in this repository. Build it first with `npm ci && npm run build`.
+
 - **Play offline** by opening `dist/index.html` in a browser with WebGL 2 and hardware acceleration. That one file contains the game. Press a key or tap a control to enable sound.
 - **Run from source** with `npm run serve` from the project root, then open [the local game](http://127.0.0.1:5173/). The development page uses native modules and the local import map. Open it through the server. Dependencies are already installed in the supplied workspace. For a fresh checkout, run `npm ci --cache .work/npm-cache` first.
 - **Rebuild** with `npm run build`. The in-process bundler in [tools/build.mjs](tools/build.mjs) inlines the minified module into the HTML. No asset server is needed for the result.
